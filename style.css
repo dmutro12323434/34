@@ -37,41 +37,4 @@ button:hover{
     position: fixed;
     align-items: center;
     justify-content: center;
-    background-color: rgba(0, 0, 0, 0.7);
-}
-
-.modal-content{
-    position: relative;
-    background-color: azure;
-    padding: 30px;
-    width: 350px;
-    border-radius: 12px;
-}
-
-.close{
-    position: absolute;
-    right: 10px;
-    color:  black;
-    padding: 5px 10px;
-    top: 10px;
-    background: transparent;
-    font-size: 24px;
-}
-
-form{
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-input{
-    padding: 8px;
-    border: none;
-    border-radius: 6px;
-}
-
-.box{
-    margin-right: 10px;
-    font-weight: bold;
-    font-size: 15px;
-}
+    background-color: rgba(0, 
