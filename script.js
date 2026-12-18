@@ -8,7 +8,7 @@ const form = document.querySelector("#profileForm");
 
 
 openButton.addEventListener("click", () => {
-    modal.style.display = "none";
+    modal.style.display = "flex";
 });
 
 closeButton.addEventListener("click", () => {
