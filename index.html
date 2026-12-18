@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>index</title>
+</head>
+<body>
+    <main class="container">
+        <button id="openModal">Увійдіть</button>
+    </main>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="close">
+                ❌
+            </button>
+
+            <h2>Вхід у профіль</h2>
+            <form id="profile-Form">
+                <libel for="username">your login: </libel>
+                <input type="text" id="username" required>
+                
+                <libel for="email">your password: </libel>
+                <input type="text" id="email" required>
+                
+                <button>Sign in</button>
+                <div class="box">
+                    <input type="checkbox" id="rememberMe">
+                    <label for="rememberMe">Remember me</label>
+                </div>
+                <a href="#">Foget password</a>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
